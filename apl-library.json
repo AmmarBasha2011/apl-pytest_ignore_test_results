@@ -1,20 +1,20 @@
 {
-  "name": "pytest_ignore_test_results",
-  "package": "pytest-ignore-test-results",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_ignore_test_results — مكتبة pytest_ignore_test_results للغة APL للغة APL",
-  "description": "مكتبة pytest_ignore_test_results للغة APL. كلمات عربية للغة APL تلف حزمة pytest_ignore_test_results.",
-  "entry": "pytest_ignore_test_results_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-ignore-test-results"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_ignore_test_results"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_ignore_test_results"
+ "name": "pytest_ignore_test_results",
+ "package": "pytest-ignore-test-results",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_ignore_test_results للغة APL",
+ "description": "مكتبة pytest_ignore_test_results للغة APL. كلمات عربية للغة APL تلف حزمة pytest_ignore_test_results.",
+ "entry": "pytest_ignore_test_results_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-ignore-test-results"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_ignore_test_results"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_ignore_test_results"
 }
